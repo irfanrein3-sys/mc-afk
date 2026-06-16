@@ -1,4 +1,3 @@
-require("dotenv").config();
 const bedrock = require("bedrock-protocol");
 
 console.log("Bot starting...");
